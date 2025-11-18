@@ -1,0 +1,212 @@
+class Product {
+  final String id;
+  final String name;
+  final String image;
+  final double price;
+  final double rating;
+  final int reviewCount;
+  final bool isAvailable;
+  final String description;
+  final String category;
+
+  Product({
+    required this.id,
+    required this.name,
+    required this.image,
+    required this.price,
+    required this.rating,
+    required this.reviewCount,
+    this.isAvailable = true,
+    required this.description,
+    required this.category,
+  });
+}
+
+// Data produk MyShop Mini
+final List<Product> dummyProducts = [
+  // MAKANAN
+  Product(
+    id: '1',
+    name: 'Nasi Goreng',
+    image: 'assets/images/makanan1.jpg',
+    price: 25000,
+    rating: 4.5,
+    reviewCount: 120,
+    description: 'Nasi goreng khas Indonesia ini menawarkan cita rasa autentik yang gurih, manis, dan sedikit smoky karena proses penggorengan dengan api panas. Dibuat dari nasi pilihan yang teksturnya pas—tidak terlalu lembek maupun keras—serta dipadukan dengan bumbu bawang putih, bawang merah, kecap manis premium, dan aneka rempah yang membuat aromanya semakin menggugah selera. Dilengkapi tambahan seperti telur, ayam suwir, atau udang, membuat hidangan ini kaya rasa dan sangat mengenyangkan. Cocok sebagai menu cepat saji yang tetap lezat, praktis untuk sarapan, bekal, ataupun makan malam keluarga.',
+    category: 'Makanan',
+  ),
+  Product(
+    id: '2',
+    name: 'Rendang',
+    image: 'assets/images/makanan2.jpg',
+    price: 35000,
+    rating: 4.8,
+    reviewCount: 95,
+    description: 'Rendang daging sapi kualitas premium ini dimasak dalam waktu lama menggunakan santan dan bumbu rempah lengkap seperti serai, jahe, lengkuas, kunyit, bawang merah, bawang putih, dan cabai, sehingga menghasilkan tekstur daging yang sangat empuk dan bumbu yang meresap hingga ke bagian terdalam. Aroma gurih khas Minang berpadu dengan rasa pedas, manis, dan rempah yang kompleks membuat rendang menjadi hidangan mewah yang cocok disajikan untuk acara keluarga ataupun santapan harian. Rendang ini praktis dipanaskan ulang dan tahan lama, sehingga ideal untuk stok di rumah.',
+    category: 'Makanan',
+  ),
+  Product(
+    id: '3',
+    name: 'Soto Ayam',
+    image: 'assets/images/makanan3.jpg',
+    price: 20000,
+    rating: 4.6,
+    reviewCount: 78,
+    description: 'Soto ayam ini hadir dengan kuah kuning yang kaya rempah, dibuat dari kaldu ayam asli yang dimasak perlahan sehingga menghasilkan rasa gurih dan hangat di tenggorokan. Suwiran ayam lembut dipadukan dengan soun, kol, seledri, dan bawang goreng, menciptakan tekstur yang beragam dalam satu mangkuk. Rasa segarnya cocok untuk segala cuaca, terutama ketika tubuh membutuhkan makanan hangat dan ringan namun tetap mengenyangkan. Hidangan ini praktis disajikan dengan nasi atau lontong sesuai selera Anda.',
+    category: 'Makanan',
+  ),
+  Product(
+    id: '4',
+    name: 'Bakso',
+    image: 'assets/images/makanan4.jpg',
+    price: 18000,
+    rating: 4.7,
+    reviewCount: 142,
+    description: 'Bakso sapi ini dibuat dari daging sapi asli berkualitas tinggi dengan tekstur kenyal, padat, dan tidak mudah hancur. Kuah kaldunya dibuat dari rebusan tulang sapi dan rempah pilihan yang menghasilkan rasa gurih alami tanpa bahan pengawet. Setiap gigitan menawarkan kelezatan yang membuat ketagihan, apalagi ketika disajikan dengan mie, bihun, tahu, pangsit, dan sambal pedas. Cocok sebagai sajian keluarga, menu jualan, atau stok makanan praktis di rumah.',
+    category: 'Makanan',
+  ),
+  Product(
+    id: '5',
+    name: 'Gado-Gado',
+    image: 'assets/images/makanan5.jpg',
+    price: 22000,
+    rating: 4.4,
+    reviewCount: 65,
+    description: 'Gado-gado ini menghadirkan kombinasi sayuran segar seperti kangkung, kacang panjang, kol, kentang, tauge, yang dipadukan dengan tahu, tempe, dan telur rebus. Semua bahan disiram saus kacang kental yang dibuat dari kacang tanah sangrai berkualitas, gula merah, bawang, dan sedikit asam yang menciptakan perpaduan rasa gurih, manis, dan sedikit segar. Hidangan ini sangat cocok bagi Anda yang mencari makanan sehat, rendah minyak, namun tetap mengenyangkan dan kaya nutrisi.',
+    category: 'Makanan',
+  ),
+  Product(
+    id: '6',
+    name: 'Ayam Geprek',
+    image: 'assets/images/makanan6.jpg',
+    price: 23000,
+    rating: 4.9,
+    reviewCount: 187,
+    description: 'Ayam geprek ini menggunakan ayam goreng crispy yang renyah di luar dan tetap juicy di dalam, lalu diulek bersama sambal rawit segar yang pedasnya nendang. Sambalnya dibuat dari cabai rawit pilihan, bawang, garam, dan sedikit jeruk limau yang menambah aroma segar. Perpaduan ayam renyah dan sambal pedas menjadikannya favorit anak muda serta penikmat makanan pedas. Cocok sebagai menu harian, makan siang, atau makan malam yang memuaskan selera.',
+    category: 'Makanan',
+  ),
+
+  // MINUMAN
+  Product(
+    id: '7',
+    name: 'Teh Botol Sosro',
+    image: 'assets/images/minuman1.jpg',
+    price: 5000,
+    rating: 4.6,
+    reviewCount: 234,
+    description: 'Teh Botol Sosro adalah minuman teh melati siap minum dengan aroma harum khas bunga melati asli dan rasa manis yang pas. Tehnya dibuat dari daun teh pilihan yang diseduh dengan teknik khusus untuk menjaga rasa tetap konsisten dan segar. Dikemas secara higienis sehingga aman diminum kapan saja, cocok sebagai minuman pendamping makanan ataupun sebagai pelepas dahaga saat cuaca panas. Minuman ini semakin nikmat ketika disajikan dalam keadaan dingin.',
+    category: 'Minuman',
+  ),
+  Product(
+    id: '8',
+    name: 'Aqua',
+    image: 'assets/images/minuman2.jpg',
+    price: 3000,
+    rating: 4.8,
+    reviewCount: 456,
+    description: 'Aqua merupakan air mineral berkualitas tinggi yang diambil dari sumber mata air pegunungan dengan proses filtrasi berlapis sehingga menghasilkan air yang murni, segar, dan aman untuk dikonsumsi setiap hari. Kandungan mineral alaminya membantu menjaga hidrasi tubuh secara optimal. Cocok untuk aktivitas sehari-hari, olahraga, ataupun bekerja. Dikemas secara higienis dan praktis sehingga dapat dibawa ke mana saja tanpa khawatir tumpah.',
+    category: 'Minuman',
+  ),
+  Product(
+    id: '9',
+    name: 'Mizone',
+    image: 'assets/images/minuman3.jpg',
+    price: 7000,
+    rating: 4.5,
+    reviewCount: 178,
+    description: 'Mizone adalah minuman isotonik dengan rasa buah-buahan segar yang membantu mengembalikan cairan tubuh dan ion yang hilang setelah beraktivitas. Rasanya tidak terlalu manis, sehingga nyaman diminum kapan saja tanpa merasa enek. Cocok untuk pekerja aktif, pelajar, atlet, maupun siapa saja yang membutuhkan minuman penyegar tubuh. Dengan kemasan yang ringan, Mizone sangat praktis dibawa ke sekolah, kantor, gym, atau untuk perjalanan jauh.',
+    category: 'Minuman',
+  ),
+  Product(
+    id: '10',
+    name: 'Pocari Sweat',
+    image: 'assets/images/minuman4.jpg',
+    price: 8000,
+    rating: 4.7,
+    reviewCount: 203,
+    description: 'Pocari Sweat adalah minuman elektrolit yang dirancang khusus untuk menggantikan cairan tubuh, natrium, dan mineral penting yang hilang karena keringat. Memiliki rasa ringan dan tidak terlalu manis sehingga sangat menyegarkan. Cocok diminum setelah olahraga, saat demam, atau saat tubuh terasa lelah. Minuman ini sangat populer sebagai solusi cepat untuk menjaga kondisi tubuh tetap fit dan terhidrasi.',
+    category: 'Minuman',
+  ),
+  Product(
+    id: '11',
+    name: 'Good Day Coffee',
+    image: 'assets/images/minuman5.jpg',
+    price: 6000,
+    rating: 4.6,
+    reviewCount: 156,
+    description: 'Good Day Coffee merupakan minuman kopi susu siap minum dengan tekstur creamy dan rasa manis yang lembut. Dibuat dari campuran kopi berkualitas dan susu, menghasilkan rasa yang ringan dan mudah dinikmati oleh pecinta kopi maupun pemula. Tersedia berbagai varian rasa menarik, menjadikannya pilihan praktis untuk menemani aktivitas harian seperti bekerja, belajar, atau bersantai.',
+    category: 'Minuman',
+  ),
+  Product(
+    id: '12',
+    name: 'Ultra Milk',
+    image: 'assets/images/minuman6.jpg',
+    price: 9000,
+    rating: 4.7,
+    reviewCount: 189,
+    description: 'Ultra Milk adalah susu UHT berkualitas tinggi yang diproses dengan teknologi pemanasan cepat sehingga nutrisinya tetap terjaga dan dapat bertahan lama tanpa pengawet. Memiliki tekstur lembut dan rasa yang natural, tersedia dalam varian cokelat, stroberi, dan original. Kaya akan kalsium, protein, dan vitamin, sehingga cocok untuk anak-anak, remaja, hingga dewasa.',
+    category: 'Minuman',
+  ),
+
+  // ELEKTRONIK
+  Product(
+    id: '13',
+    name: 'Smartphone',
+    image: 'assets/images/elektronik1.jpg',
+    price: 3500000,
+    rating: 4.8,
+    reviewCount: 342,
+    description: 'Smartphone ini hadir dengan desain modern, layar jernih beresolusi tinggi, dan performa cepat berkat prosesor terbaru yang mampu menjalankan berbagai aplikasi secara mulus. Dilengkapi kamera berkualitas tinggi untuk foto dan video yang tajam, kapasitas baterai besar yang tahan lama, serta fitur-fitur canggih seperti fingerprint, face unlock, dan konektivitas 4G/5G. Cocok untuk kebutuhan kerja, hiburan, gaming, hingga fotografi sehari-hari.',
+    category: 'Elektronik',
+  ),
+  Product(
+    id: '14',
+    name: 'Laptop',
+    image: 'assets/images/elektronik2.jpg',
+    price: 7500000,
+    rating: 4.7,
+    reviewCount: 267,
+    description: 'Laptop ini memiliki performa tangguh dengan prosesor cepat, RAM besar, dan storage SSD yang membuat proses booting dan multitasking menjadi lebih responsif. Layarnya nyaman untuk bekerja dalam waktu lama, sedangkan bodinya ringan sehingga mudah dibawa ke kampus, kantor, atau perjalanan. Cocok untuk pekerjaan harian, editing, programming, hingga kebutuhan multimedia.',
+    category: 'Elektronik',
+  ),
+  Product(
+    id: '15',
+    name: 'Televisi LED',
+    image: 'assets/images/elektronik3.jpg',
+    price: 4200000,
+    rating: 4.6,
+    reviewCount: 198,
+    description: 'TV LED ini menawarkan kualitas gambar tajam dengan warna yang hidup berkat teknologi layar modern. Desainnya ramping dan elegan, cocok untuk mempercantik ruang tamu, kamar, atau ruang keluarga. Didukung fitur hemat energi dan banyak model sudah memiliki teknologi Smart TV yang memungkinkan pengguna menikmati Youtube, Netflix, dan aplikasi streaming lainnya tanpa perangkat tambahan.',
+    category: 'Elektronik',
+  ),
+  Product(
+    id: '16',
+    name: 'Kulkas',
+    image: 'assets/images/elektronik4.jpg',
+    price: 3800000,
+    rating: 4.5,
+    reviewCount: 156,
+    description: 'Kulkas ini dirancang dengan teknologi pendinginan cepat dan stabil yang menjaga kesegaran makanan lebih lama. Memiliki ruang penyimpanan luas, rak yang kokoh, serta kompartemen khusus untuk sayuran, buah, dan daging. Energi yang digunakan lebih hemat berkat teknologi inverter, sehingga cocok untuk penggunaan rumah tangga sehari-hari.',
+    category: 'Elektronik',
+  ),
+  Product(
+    id: '17',
+    name: 'Mesin Cuci',
+    image: 'assets/images/elektronik5.jpg',
+    price: 2900000,
+    rating: 4.6,
+    reviewCount: 234,
+    description: 'Mesin cuci ini dilengkapi berbagai mode pencucian cerdas yang dapat disesuaikan dengan jenis bahan pakaian. Putarannya kuat namun tetap aman untuk serat kain. Fitur hemat air dan listrik membuat penggunaannya lebih efisien. Dengan kapasitas yang besar, mesin cuci ini ideal untuk keluarga kecil maupun besar.',
+    category: 'Elektronik',
+  ),
+  Product(
+    id: '18',
+    name: 'Headset / Headphone',
+    image: 'assets/images/elektronik6.jpg',
+    price: 450000,
+    rating: 4.7,
+    reviewCount: 389,
+    description: 'Headset ini menawarkan kualitas suara jernih dengan bass yang mantap, membuat pengalaman mendengarkan musik atau bermain game menjadi lebih imersif. Desainnya ergonomis sehingga nyaman digunakan dalam waktu lama. Tersedia dalam versi kabel dan nirkabel dengan koneksi stabil, cocok untuk gaming, meeting, editing audio, atau sekadar menikmati musik favorit.',
+    category: 'Elektronik',
+  ),
+];
